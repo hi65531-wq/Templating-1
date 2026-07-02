@@ -32,7 +32,7 @@ int main()
     cout << "Max of 5 and 20 : " << max_two(5, 20) << endl;
     cout << "Max of 5, 50, and 15: " << max_three(5, 50, 15) << endl;
 
-    double x = 10.9, y = 9.8;
+    int x = 10, y = 9;
     cout << "Before swapping: x = " << x << ", y = " << y << endl;
 
     xy_swap(x, y);
